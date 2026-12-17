@@ -1,0 +1,13 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Git and local artifacts
+.git
+.gitignore
+agenticai
+__pycache__
+*.pyc
+agno.db
+.DS_Store

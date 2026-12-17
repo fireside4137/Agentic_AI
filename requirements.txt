@@ -1,0 +1,12 @@
+agno
+groq
+google-genai
+youtube-transcript-api
+python-dotenv
+streamlit
+yfinance
+ddgs
+firecrawl-py
+elevenlabs
+rich
+sqlalchemy

@@ -1,0 +1,23 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+agenticai/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local database & generated media
+agno.db
+*.db
+*.mp3
+*.wav
+
+# OS files
+.DS_Store
