@@ -31,4 +31,5 @@ def build_agent():
 
 groq_agent = build_agent()
 
-groq_agent.print_response("generate a cheerful audio music sequence of 15 seconds, and store it in an audio file in the project root directory.")
+if __name__ == "__main__":
+    groq_agent.print_response("generate a cheerful audio music sequence of 15 seconds, and store it in an audio file in the project root directory.")

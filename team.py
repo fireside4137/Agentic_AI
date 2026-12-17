@@ -34,4 +34,5 @@ team_leader = Team(
 )
 
 
-team_leader.print_response("What is the capital of india?")
+if __name__ == "__main__":
+    team_leader.print_response("What is the capital of india?")

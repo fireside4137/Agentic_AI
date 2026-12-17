@@ -10,7 +10,6 @@ from dotenv import load_dotenv
 load_dotenv()
 
 db = SqliteDb(db_file="agno.db")
-db.clear_memories()
 
 def build_agent():
     agent =  Agent(
@@ -25,13 +24,14 @@ def build_agent():
 
 agent = build_agent()
 
-user_id = "rahul@gmail.com"
-agent.print_response("Share the NVDA stock price in INR and show the current exchange rate.", user_id=user_id)
-agent.print_response("Should I buy it?", user_id=user_id)
+if __name__ == "__main__":
+    user_id = "rahul@gmail.com"
+    agent.print_response("Share the NVDA stock price in INR and show the current exchange rate.", user_id=user_id)
+    agent.print_response("Should I buy it?", user_id=user_id)
 
-memories = agent.get_user_memories(
-    user_id=user_id
-)
+    memories = agent.get_user_memories(
+        user_id=user_id
+    )
 
-print("MEMORIES: ")
-pprint(memories)
+    print("MEMORIES: ")
+    pprint(memories)

@@ -21,8 +21,8 @@ A collection of AI agents and multi-agent workflows built with [Agno](https://gi
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
-   cd AGENTICAI
+   git clone https://github.com/fireside4137/Agentic_AI.git
+   cd Agentic_AI
    ```
 
 2. **Create and activate a virtual environment**

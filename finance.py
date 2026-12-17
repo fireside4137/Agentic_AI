@@ -29,4 +29,5 @@ def build_agent():
 
 groq_agent = build_agent()
 
-groq_agent.print_response("Share the NVDA stock price in INR and show the current exchange rate.")
+if __name__ == "__main__":
+    groq_agent.print_response("Share the NVDA stock price in INR and show the current exchange rate.")
